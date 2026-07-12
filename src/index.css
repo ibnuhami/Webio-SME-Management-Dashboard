@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #024594;
+  --color-primary-container: #2c5ead;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #cbdaff;
+  --color-secondary: #006492;
+  --color-secondary-container: #51bdff;
+  --color-on-secondary: #ffffff;
+  --color-tertiary: #703900;
+  --color-tertiary-container: #934d00;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-background: #f9f9ff;
+  --color-surface: #f9f9ff;
+  --color-surface-container: #ededf5;
+  --color-surface-container-low: #f3f3fa;
+  --color-surface-container-high: #e7e7ef;
+  --color-surface-container-highest: #e2e2e9;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #191b21;
+  --color-on-surface-variant: #434751;
+  --color-outline: #737782;
+  --color-outline-variant: #c3c6d3;
+}
+
+/* Custom scrollbar utility */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c3c6d3;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #737782;
+}

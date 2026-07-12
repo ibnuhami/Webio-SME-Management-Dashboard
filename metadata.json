@@ -1,0 +1,6 @@
+{
+  "name": "Webio — SME Management",
+  "description": "Dashboard manajemen bisnis komprehensif untuk UMKM F&B multi-cabang (Kemang, Sudirman, Bintaro) untuk memantau POS, stok, staff, dan keuangan secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
